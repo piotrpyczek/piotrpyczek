@@ -1,42 +1,129 @@
+
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:12304a,100:0078d4&height=200&section=header&text=PIOTR&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=.NET%20FULL%20STACK%20DEVELOPER&descAlignY=60&descSize=18" width="100%" />
 
 # 👋 Hi, I'm Piotr
 
-### 💻 Full Stack Developer
+### .NET Full Stack Developer | Software Engineer
 
-*Building modern applications, one line of code at a time.*
+**Building scalable, maintainable and high-performance applications.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=180&section=header&text=Welcome%20to%20my%20GitHub&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
-
-[![GitHub followers](https://img.shields.io/github/followers/piotrpyczek?style=for-the-badge&logo=github&color=181717)](https://github.com/piotrpyczek)
-[![GitHub stars](https://img.shields.io/github/stars/piotrpyczek?style=for-the-badge&logo=github&color=yellow)](https://github.com/piotrpyczek)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/piotrpyczek)
+[![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 👨‍💻 Full Stack Developer
-- 🌱 Always learning and exploring new technologies
-- ⚡ Interested in modern web development
-- 🎯 Focused on writing clean and efficient code
-- 💡 Turning ideas into digital solutions
+I'm a **.NET Full Stack Developer** focused on designing and developing robust, scalable and maintainable software solutions.
+
+My experience and technical interests include:
+
+- 💻 Backend development with C# and .NET ecosystem
+- 🌐 Frontend development using Angular and TypeScript
+- 🏗️ Software architecture and design patterns
+- ⚡ REST APIs, distributed systems and integrations
+- 🗄️ Relational and NoSQL databases
+- 🧪 Unit and integration testing
+- ☁️ Microsoft Azure and Docker
+- 🔄 Clean Code, SOLID and CQRS principles
+
+I believe in writing clean code, building reliable systems and continuously improving software quality.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
+
+### 🔹 Backend Development
+
+<p>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/WCF-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
+</p>
+
+- .NET Framework / .NET Core
+- ASP.NET / REST API / WCF
+- LINQ / ADO.NET
+- Entity Framework / NHibernate / Dapper
+- FluentValidation / MediatR
+- WinForms / DevExpress
+
+### 🔹 Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=angular,typescript,javascript,html,css" />
+</p>
+
+- Angular
+- TypeScript / JavaScript
+- RxJS
+- HTML5 / CSS3
+
+### 🔹 Databases & Caching
+
+<p>
+<img src="https://skillicons.dev/icons?i=mssql,mongodb,redis" />
+</p>
+
+- Microsoft SQL Server
+- Oracle Database
+- MongoDB
+- Redis
+
+### 🔹 Testing & Quality
+
+- Unit Testing
+- Integration Testing
+- xUnit
+- Clean Code
+- SOLID Principles
+- Design Patterns
+
+### 🔹 Architecture & Design
+
+- CQRS
+- Mediator Pattern
+- SOLID
+- Design Patterns
+- Layered Architecture
+- RESTful Architecture
+
+### 🔹 DevOps & Infrastructure
+
+<p>
+<img src="https://skillicons.dev/icons?i=azure,docker,kafka,git,github,windows" />
+</p>
+
+- Microsoft Azure
+- Docker
+- Apache Kafka
+- IIS
+- Windows Services
+- Git
+
+### 🔹 Development Tools
+
+- Microsoft Visual Studio 2008–2022
+- SQL Server Management Studio (SSMS)
+
+---
+
+## 🏗️ Engineering Principles
 
 <div align="center">
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
-
-### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,java" />
-
-### Database & Tools
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,git,github,vscode,docker" />
+<img src="https://img.shields.io/badge/Clean_Code-00599C?style=flat-square"/>
+<img src="https://img.shields.io/badge/SOLID-0078D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/CQRS-512BD4?style=flat-square"/>
+<img src="https://img.shields.io/badge/Design_Patterns-00897B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Unit_Testing-2E7D32?style=flat-square"/>
 
 </div>
 
@@ -46,7 +133,7 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=piotrpyczek&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=piotrpyczek&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=piotrpyczek&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
@@ -56,17 +143,7 @@
 
 ---
 
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
-
-</div>
-
----
-
-## 🌐 Connect With Me
+## 🌐 Let's Connect
 
 <div align="center">
 
@@ -74,14 +151,10 @@
 
 </div>
 
----
-
 <div align="center">
 
-### 💜 Thanks for visiting my profile!
+### 💻 Engineering quality. Delivering value. Building the future.
 
-*Code. Create. Innovate.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:0f172a&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078d4,50:12304a,100:0d1117&height=110&section=footer" width="100%" />
 
 </div>
